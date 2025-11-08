@@ -1,0 +1,11 @@
+# python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# vcs / os
+.git/
+.gitignore
+.DS_Store
+Thumbs.db
